@@ -48,7 +48,7 @@ GitHub Stats
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api?username=AlaaAboElfadl&show_icons=true&theme=tokyonight"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaAboElfadl&layout=compact&theme=tokyonight"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlaaAboElfadl&layout=compact&theme=tokyonight&hide=jupyter%20notebook&langs_count=6"/>
 
 </div>
 
